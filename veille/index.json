@@ -1,5 +1,39 @@
 [
   {
+    "date": "2026-11-29",
+    "type": "daily",
+    "file": "2026-11-29.md",
+    "articles": [
+      {
+        "titre": "College Board confirme une violation de données après des modifications de mots de passe non autorisées",
+        "title": "College Board confirms data breach after unauthorized password changes",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+        "published": "2026-11-28",
+        "resume": "College Board a confirmé avoir subi une violation de données après que des étudiants ont signalé des modifications inattendues de leurs mots de passe. L'organisation a indiqué que des acteurs malveillants avaient accédé à ses systèmes d'inscription aux comptes et de demandes d'aide financière.",
+        "impact": "Cet incident oblige les équipes réseau à renforcer la surveillance des accès aux comptes et à auditer la robustesse des politiques d'authentification sur les plateformes critiques."
+      },
+      {
+        "titre": "Les utilitaires Windows Q-Dir et DesktopOK compromis pour diffuser un RAT Python",
+        "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+        "published": "2026-11-28",
+        "resume": "Les canaux de distribution officiels des utilitaires Windows Q-Dir et DesktopOK ont été compromis. Des installateurs piégés contenant des logiciels malveillants d'accès à distance basés sur Python ont ainsi été diffusés.",
+        "impact": "Pour l'administrateur réseau, cela démontre la nécessité de contrôler rigoureusement les téléchargements de logiciels tiers et de surveiller l'exécution de scripts non autorisés sur les postes de travail."
+      },
+      {
+        "titre": "Une nouvelle violation de données chez Boston Scientific expose des informations personnelles et médicales",
+        "title": "New Boston Scientific data breach exposes personal, medical info",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
+        "published": "2026-11-27",
+        "resume": "L'entreprise de technologie médicale Boston Scientific envoie actuellement des avis de violation de données aux personnes touchées par une cyberattaque. Cet incident a entraîné l'exposition d'informations personnelles et médicales.",
+        "impact": "Cette situation rappelle aux administrateurs l'importance cruciale de segmenter les réseaux de santé et de protéger hermétiquement les bases de données sensibles contre les exfiltrations."
+      }
+    ]
+  },
+  {
     "date": "2026-11-28",
     "type": "daily",
     "file": "2026-11-28.md",
