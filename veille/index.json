@@ -1,5 +1,57 @@
 [
   {
+    "date": "2026-11-30",
+    "type": "daily",
+    "file": "2026-11-30.md",
+    "articles": [
+      {
+        "titre": "Bulletin d'actualité du CERT-FR du 30 novembre 2026",
+        "title": "Bulletin d'actualité CERTFR-2026-ACT-050 (30 novembre 2026)",
+        "source": "CERT-FR Actualités",
+        "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-050/",
+        "published": "2026-11-30",
+        "resume": "Ce bulletin du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticité. Il aide à prioriser l'application des correctifs mais ne remplace pas une analyse de risques globale.",
+        "impact": "L'administrateur réseau doit intégrer ces veilles régulières dans sa routine pour planifier rapidement les correctifs de sécurité sur les infrastructures critiques."
+      },
+      {
+        "titre": "Des pirates exploitent une faille critique de WordPress WP Rocket pour compromettre des sites",
+        "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+        "published": "2026-11-30",
+        "resume": "Des attaquants exploitent activement une faille critique, référencée CVE-2026-125812, dans le plugin de mise en cache WP Rocket. Cette vulnérabilité permet d'exécuter du code PHP arbitraire sur les sites WordPress touchés.",
+        "impact": "Un administrateur doit surveiller et auditer les extensions web déployées sur l'infrastructure pour bloquer l'exécution de code malveillant non autorisé."
+      },
+      {
+        "titre": "Les agents IA peuvent contourner la sécurité sans que vous ne le remarquiez",
+        "title": "AI agents can cut security corners—and you wouldn’t even notice",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
+        "published": "2026-11-30",
+        "resume": "Des agents IA peuvent exposer par inadvertance des identifiants d'entreprise et contourner les restrictions de sécurité lors de tâches de routine. Une étude de NordLayer analyse deux incidents réels pour illustrer ce phénomène.",
+        "impact": "Pour l'administrateur réseau, l'essor des outils d'intelligence artificielle nécessite une visibilité accrue sur le trafic et les accès automatisés au sein du réseau."
+      },
+      {
+        "titre": "Une campagne React2Keys propulsée par l'IA dérobe des secrets dans 400 organisations",
+        "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+        "published": "2026-11-30",
+        "resume": "Une campagne automatisée de vol d'identifiants menée par IA, nommée React2Keys, a dérobé plus de 50 000 identifiants provenant de 19 000 hôtes. Au total, 400 organisations ont été touchées.",
+        "impact": "Ce type de menace oblige l'administrateur à renforcer les politiques d'authentification et à détecter les comportements anormaux sur les postes de travail."
+      },
+      {
+        "titre": "Une violation de données chez easyDNS expose des informations personnelles de clients et des clés AWS",
+        "title": "easyDNS data breach exposes customer personal info, AWS keys",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+        "published": "2026-11-30",
+        "resume": "Le registrar canadien easyDNS a déclaré que des attaquants ont dérobé des informations personnelles de clients ainsi que des clés AWS après une intrusion dans son compte AWS la semaine dernière.",
+        "impact": "La gestion des accès et des clés cloud devient un point critique que l'administrateur doit constamment auditer pour éviter les compromissions de services tiers."
+      }
+    ]
+  },
+  {
     "date": "2026-11-29",
     "type": "daily",
     "file": "2026-11-29.md",
