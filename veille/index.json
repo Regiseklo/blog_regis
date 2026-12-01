@@ -1,5 +1,39 @@
 [
   {
+    "date": "2026-12-02",
+    "type": "daily",
+    "file": "2026-12-02.md",
+    "articles": [
+      {
+        "titre": "Le Royaume-Uni enquête sur une cyberattaque présumée alimentée par l'IA contre le département des pensions",
+        "title": "UK probes suspected AI-powered cyberattack on pensions department",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+        "published": "2026-12-01",
+        "resume": "Le ministère du Travail et des Pensions au Royaume-Uni a été compromis la semaine dernière lors d'une cyberattaque. Cette attaque a probablement fait appel à des outils d'intelligence artificielle.",
+        "impact": "L'administrateur réseau doit désormais intégrer dans ses défenses la menace croissante des attaques automatisées et sophistiquées propulsées par l'intelligence artificielle."
+      },
+      {
+        "titre": "Le Canada déclare qu'une attaque guidée par l'IA a pénétré son système de permis d'exportation",
+        "title": "Canada says AI-driven attack breached its export permit system",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+        "published": "2026-12-01",
+        "resume": "Le gouvernement fédéral canadien a mis hors ligne son système de contrôle des exportations après une intrusion. Les pirates informatiques ont réussi à briser les défenses en utilisant des outils pilotés par l'IA.",
+        "impact": "Ce type d'incident oblige l'équipe infrastructure à repenser la segmentation du réseau et à surveiller en temps réel les comportements anormaux face à des menaces hautement automatisées."
+      },
+      {
+        "titre": "Pourquoi le Service Desk doit repenser la vérification d'identité",
+        "title": "Why the Service Desk Must Rethink Identity Verification",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
+        "published": "2026-12-01",
+        "resume": "Le clonage vocal par l'IA et les deepfakes rendent les méthodes traditionnelles de vérification d'identité peu fiables pour les centres de support informatique. Des solutions comme des contrôles de récupération de compte renforcés sont recommandées pour bloquer ces usurpations.",
+        "impact": "En tant que gestionnaire des accès et des comptes utilisateurs, l'administrateur réseau doit durcir les procédures d'authentification pour contrer le phishing vocal et les deepfakes."
+      }
+    ]
+  },
+  {
     "date": "2026-11-30",
     "type": "daily",
     "file": "2026-11-30.md",
