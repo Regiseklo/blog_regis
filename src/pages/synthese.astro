@@ -9,14 +9,15 @@ import BaseLayout from "../layouts/BaseLayout.astro";
   </div>
 
   <iframe
-    src="/tableau-synthese-e5.pdf"
+    src="/tableau-synthese-e5.pdf#view=FitH&toolbar=1"
     class="w-full mb-6"
-    style="height: 800px;"
+    style="height: 85vh; min-height: 800px;"
     title="Tableau de synthèse E5"
   ></iframe>
 
   <div class="flex gap-4 mb-10">
-    <a href="/tableau-synthese-e5.pdf" target="_blank" class="btn">Ouvrir en plein écran</a>
+    <a href="/tableau-synthese-e5.pdf" target="_blank" rel="noopener" class="btn">Ouvrir en plein écran</a>
+    <a href="/tableau-synthese-e5.pdf" download class="btn">Télécharger le PDF</a>
     <a href="/Tableau_synthese_E5.xlsx" download class="btn">Télécharger le fichier Excel</a>
   </div>
 </BaseLayout>
