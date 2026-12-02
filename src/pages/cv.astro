@@ -9,10 +9,10 @@ import TimeLineElement from "../components/cv/TimeLine.astro";
   </div>
 
   <div class="mb-10 text-justify">
-    Étudiant en BTS SIO option SISR (Solutions d'infrastructure, systèmes et réseaux), j'ai commencé mes études
-    supérieures en Systèmes et Réseaux Informatiques à l'École polytechnique de Lomé, au Togo, avant de poursuivre en
-    France. Je me forme à l'administration d'infrastructures à travers des projets pratiques : Active Directory, stockage
-    en réseau, hotspot Wi-Fi, bases de données, authentification par badge RFID.
+    Je suis étudiant en BTS SIO option SISR (Solutions d'infrastructure, systèmes et réseaux). J'ai commencé mes études
+    supérieures en Systèmes et Réseaux Informatiques à l'École polytechnique de Lomé, au Togo, avant de continuer en
+    France. Ce que je préfère, c'est monter des choses concrètes : un domaine Active Directory, un NAS, un hotspot
+    Wi-Fi, un système de badges RFID.
   </div>
 
   <div class="mb-5">
@@ -24,12 +24,14 @@ import TimeLineElement from "../components/cv/TimeLine.astro";
       title="Cycle licence en Systèmes et Réseaux Informatiques (SRI)"
       subtitle="2024 – 2026, École polytechnique de Lomé, Lomé, Togo"
     >
-      Labs réseau sous Cisco et GNS3, puis cinq projets de formation menés en équipe : domaine Active Directory avec DHCP et DNS, NAS sous OpenMediaVault,
-      serveur web Apache sous Debian, bases de données PostgreSQL et Oracle, authentification RFID dans le cadre du cours
-      de gestion de projet. <a href="/projects" class="underline">Voir les fiches</a>.
+      J'y ai fait des labs réseau sous Cisco et GNS3, puis quatre projets en équipe : un domaine Active Directory avec
+      DHCP et DNS, un NAS sous OpenMediaVault, un serveur web Apache sous Debian et un système d'authentification RFID
+      pour le cours de gestion de projet. J'ai aussi travaillé sur les bases de données (PostgreSQL et Oracle) en
+      travaux pratiques. <a href="/projects" class="underline">Voir les fiches</a>.
     </TimeLineElement>
     <TimeLineElement title="Hotspot Wi-Fi MikroTik" subtitle="2026, projet personnel">
-      Hotspot centralisé avec roaming entre bornes, profils d'accès par durée et outil Python de génération de tickets.
+      Un hotspot Wi-Fi sur un routeur MikroTik, avec roaming entre plusieurs bornes, des accès limités dans le temps et
+      un petit outil en Python pour générer les tickets.
       <a href="/projects#hotspot" class="underline">Voir la fiche</a>.
     </TimeLineElement>
     <TimeLineElement
@@ -39,85 +41,52 @@ import TimeLineElement from "../components/cv/TimeLine.astro";
       Ateliers de professionnalisation, travaux pratiques de routage et gestion des droits sous Windows Server avec le modèle AGDLP.
     </TimeLineElement>
     <TimeLineElement title="Portfolio et veille technologique" subtitle="Novembre 2026 – en cours">
-      Création de ce site et mise en place d'une veille technologique alimentée automatiquement.
+      J'ai créé ce site et mis en place une veille technologique qui se met à jour toute seule.
       <a href="/veille" class="underline">Voir la veille</a>.
     </TimeLineElement>
     <!-- À COMPLÉTER : périodes exactes des projets de Lomé. -->
   </div>
 
   <div class="mb-5">
-    <div class="text-3xl w-full font-bold">Compétences du bloc « Support et mise à disposition de services informatiques »</div>
+    <div class="text-3xl w-full font-bold">Ce que je sais faire</div>
   </div>
 
   <ul class="list-disc mx-6 mb-10 grid gap-3">
     <li>
-      <b>Gérer le patrimoine informatique (B1.1).</b> Gérer des sauvegardes et vérifier les restaurations : sauvegardes
-      programmées, à froid et à chaud avec Oracle (RMAN), restauration d'une base après une panne simulée. Mettre en
-      place des niveaux d'habilitation : création d'utilisateurs et contrôle des droits sous Debian, domaine Active
-      Directory, gestion des droits par groupes selon le modèle AGDLP (travaux pratiques du BTS), profils d'accès par
-      durée sur le hotspot.
-      <a href="/projects#bases-de-donnees" class="underline">Bases de données</a>,
-      <a href="/projects#serveur-web" class="underline">Serveur web</a>.
-    </li>
-    <li>
-      <b>Répondre aux incidents et aux demandes d'assistance (B1.2).</b> Diagnostiquer et résoudre un incident : problèmes
-      réseau et de pare-feu qui bloquaient l'accès à un NAS, panne simulée d'une base Oracle, gestion des incidents et
-      prévention des pannes.
-      <a href="/projects#nas" class="underline">NAS</a>,
-      <a href="/projects#bases-de-donnees" class="underline">Bases de données</a>.
-    </li>
-    <li>
-      <b>Développer la présence en ligne de l'organisation (B1.3).</b> Conception et publication de ce portfolio, avec
-      mentions légales, hébergement et flux RSS.
-      <a href="/mentions-legales" class="underline">Mentions légales</a>.
-    </li>
-    <li>
-      <b>Travailler en mode projet (B1.4).</b> Projet d'authentification RFID et de suivi des présences réalisé en équipe
-      dans le cadre du cours de gestion de projet, dont j'ai assuré la partie logicielle.
-      <a href="/projects#rfid" class="underline">Authentification RFID</a>.
-    </li>
-    <li>
-      <b>Mettre à disposition des utilisateurs un service informatique (B1.5).</b> Déployer des services utilisables :
-      domaine Active Directory (installation des rôles et création du domaine), NAS configuré et accessible depuis un
-      navigateur, accès Wi-Fi par tickets.
-      <a href="/projects#windows-server" class="underline">Active Directory</a>,
-      <a href="/projects#nas" class="underline">NAS</a>,
+      <b>Réseau.</b> Sous Cisco (avec GNS3), j'ai monté des VLAN, du routage inter-VLAN et du DHCP avec relais, et j'ai
+      utilisé SSH à la place de Telnet pour administrer les équipements. Sur MikroTik, j'ai centralisé le DHCP et le
+      hotspot pour que le Wi-Fi fonctionne sur plusieurs bornes avec roaming, avec des accès limités dans le temps.
       <a href="/projects#hotspot" class="underline">Hotspot</a>.
     </li>
     <li>
-      <b>Organiser son développement professionnel (B1.6).</b> Veille technologique régulière, publiée sur ce site.
+      <b>Windows Server.</b> J'ai installé les rôles et créé un domaine Active Directory, avec DHCP et DNS. En BTS, je
+      gère les droits avec le modèle AGDLP, en PowerShell.
+      <a href="/projects#windows-server" class="underline">Active Directory</a>.
+    </li>
+    <li>
+      <b>Linux.</b> Sous Debian, j'ai installé et configuré un serveur web Apache, créé des utilisateurs et réglé leurs
+      droits (<code>adduser</code>, <code>chown</code>, <code>chmod</code>).
+      <a href="/projects#serveur-web" class="underline">Serveur web</a>.
+    </li>
+    <li>
+      <b>Stockage, sauvegardes et bases de données.</b> J'ai déployé un NAS avec OpenMediaVault sur un Raspberry Pi, et
+      réglé les problèmes réseau et de pare-feu qui bloquaient l'accès. Côté bases de données, j'ai fait du SQL avec
+      PostgreSQL, puis des sauvegardes programmées, à froid et à chaud, avec Oracle (RMAN), et restauré une base après
+      une panne simulée.
+      <a href="/projects#nas" class="underline">NAS</a>.
+    </li>
+    <li>
+      <b>Développement et outils.</b> J'ai écrit la partie logicielle du système d'authentification RFID, un projet
+      d'équipe pour le cours de gestion de projet, et un outil en Python avec interface graphique pour générer les
+      tickets du hotspot.
+      <a href="/projects#rfid" class="underline">Authentification RFID</a>.
+    </li>
+    <li>
+      <b>Présence en ligne et veille.</b> J'ai conçu et publié ce portfolio, avec les mentions légales, l'hébergement
+      et un flux RSS, et je fais une veille technologique régulière, publiée sur ce site.
+      <a href="/mentions-legales" class="underline">Mentions légales</a>,
       <a href="/veille" class="underline">Veille</a>.
     </li>
   </ul>
-  <!-- À PRÉCISER pour chaque compétence : ta contribution personnelle dans les travaux d'équipe. B1.2 est la plus fragile : ajouter un exemple d'incident ou de demande traité(e). B1.6 : mettre à jour le profil LinkedIn. -->
-
-  <div class="mb-5">
-    <div class="text-3xl w-full font-bold">Compétences complémentaires de l'option SISR</div>
-  </div>
-
-  <ul class="list-disc mx-6 mb-8 grid gap-3">
-    <li>
-      <b>Administration des systèmes et des réseaux (bloc 2).</b> Concevoir, installer, tester, déployer puis exploiter
-      une infrastructure : centralisation du DHCP et du hotspot avec roaming (MikroTik), Windows Server (Active
-      Directory, DHCP, DNS), NAS, serveur web Apache sous Debian, labs Cisco sous GNS3 (VLAN, routage inter-VLAN, DHCP
-      avec relais).
-    </li>
-    <li>
-      <b>Cybersécurité (bloc 3).</b> Protéger les données par des sauvegardes à froid et à chaud, contrôler les accès et
-      l'authentification (Active Directory, badges RFID), sécuriser les accès d'administration des équipements Cisco (SSH à
-      la place de Telnet).
-    </li>
-    <li>
-      <b>Administration Linux.</b> Installation et configuration d'un serveur web Apache sous Debian, création
-      d'utilisateurs et contrôle de leurs droits (<code>adduser</code>, <code>chown</code>, <code>chmod</code>).
-    </li>
-    <li>
-      <b>Bases de données.</b> SQL et manipulation d'une base avec PostgreSQL ; sauvegarde, restauration et modes de
-      démarrage avec Oracle.
-    </li>
-    <li>
-      <b>Scripts.</b> PowerShell pour l'administration Windows, Python pour les outils internes (génération de tickets PDF
-      avec interface graphique).
-    </li>
-  </ul>
+  <!-- À PRÉCISER pour chaque point : ta contribution personnelle dans les travaux d'équipe. Le plus fragile : ajouter un exemple concret d'incident ou de demande que tu as traité(e). Mettre à jour le profil LinkedIn. -->
 </BaseLayout>
