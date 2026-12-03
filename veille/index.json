@@ -1,5 +1,48 @@
 [
   {
+    "date": "2026-12-03",
+    "type": "daily",
+    "file": "2026-12-03.md",
+    "articles": [
+      {
+        "titre": "Une attaque par IA autonome a ciblé Perplexity pour voler des informations d'identification cloud",
+        "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+        "published": "2026-12-02",
+        "resume": "Perplexity a été la cible d'un agent de piratage autonome propulsé par l'IA lors d'une tentative infructueuse de vol d'identifiants cloud. Cette attaque visait à obtenir l'accès à des modèles d'IA avancés via Amazon Bedrock.",
+        "impact": "L'émergence d'attaques automatisées par IA oblige l'administrateur réseau à renforcer la surveillance des comportements anormaux et à adapter les stratégies de défense pour contrer des menaces aussi rapides et dynamiques."
+      },
+      {
+        "titre": "Un outil de test d'intrusion par IA utilisé pour pirater les serveurs Linux d'un FAI et voler des données",
+        "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+        "published": "2026-12-02",
+        "resume": "Des pirates informatiques utilisant le framework de test d'intrusion CyberStrikeAI ont réussi à pénétrer dans les systèmes Linux d'un fournisseur d'accès à Internet. Ils en ont profité pour consulter les dossiers des abonnés et installer des shells PHP.",
+        "impact": "Face à l'utilisation d'outils d'intrusion automatisés par l'intelligence artificielle, l'administrateur réseau doit continuellement auditer la sécurité de ses serveurs Linux et verrouiller l'accès aux portes dérobées potentielles."
+      },
+      {
+        "titre": "Foxconn confirme une violation de données après une demande de rançon de 15 millions de dollars",
+        "title": "Foxconn confirms security breach after hackers demand $15 million",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+        "published": "2026-12-02",
+        "resume": "Le géant de la fabrication électronique Foxconn a confirmé avoir subi une violation de sécurité menée par le groupe WhiteArmor. Les attaquants affirment avoir volé 55 Go de données et réclament une rançon de 15 millions de dollars.",
+        "impact": "Ce type d'incident majeur rappelle à l'administrateur réseau l'importance cruciale de segmenter les réseaux et de sécuriser les sauvegardes pour limiter l'impact des exfiltrations massives de données."
+      },
+      {
+        "titre": "pCloud confirme que des pirates ont accédé à des coffres-forts de mots de passe chiffrés",
+        "title": "pCloud confirms hackers accessed encrypted password vaults",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
+        "published": "2026-12-02",
+        "resume": "Le service pCloud Pass a prévenu ses utilisateurs que des copies chiffrées de leurs données de coffre-fort ont été exposées lors d'une cyberattaque récemment divulguée. Les pirates ont ainsi pu obtenir un accès non autorisé à ces informations sensibles.",
+        "impact": "Pour un administrateur réseau, cette faille souligne la nécessité de redoubler de vigilance sur la sécurité des services de stockage tiers et de privilégier des architectures zero-trust strictes."
+      }
+    ]
+  },
+  {
     "date": "2026-12-02",
     "type": "daily",
     "file": "2026-12-02.md",
