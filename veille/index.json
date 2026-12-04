@@ -1,5 +1,48 @@
 [
   {
+    "date": "2026-12-04",
+    "type": "daily",
+    "file": "2026-12-04.md",
+    "articles": [
+      {
+        "titre": "DoorDash divulgue une violation de données causée par une cyberattaque propulsée par l'IA",
+        "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+        "published": "2026-12-04",
+        "resume": "DoorDash prévient ses utilisateurs d'une violation de données après que des cybercriminels ont utilisé des outils automatisés basés sur l'IA pour s'introduire dans ses systèmes. Cette attaque a permis aux pirates de voler des informations concernant les clients.",
+        "impact": "Cette menace oblige le technicien réseau à intégrer l'intelligence artificielle dans la surveillance des comportements anormaux sur l'infrastructure."
+      },
+      {
+        "titre": "Une faille critique sous Linux vieille de 21 ans permet aux hackers de contourner les règles du pare-feu IPv6",
+        "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+        "published": "2026-12-03",
+        "resume": "Une vulnérabilité critique du noyau Linux, présente depuis près de 21 ans, a été découverte. Elle permet à des attaquants distants de contourner les règles de pare-feu en utilisant des paquets IPv6 spécialement conçus.",
+        "impact": "L'administrateur système et réseau doit auditer et patcher en urgence les noyaux Linux de son parc pour contrer le contournement du pare-feu."
+      },
+      {
+        "titre": "Une campagne de phishing par code d'appareil implante des appareils malveillants dans 305 locataires Entra",
+        "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+        "published": "2026-12-03",
+        "resume": "Des pirates menant une campagne de phishing par code d'appareil ont enregistré plus de 400 appareils Windows malveillants dans des environnements Microsoft Entra ID. Cette intrusion touche au total 305 organisations différentes.",
+        "impact": "L'équipe en charge des réseaux et de l'annuaire doit renforcer le contrôle d'accès et la validation des terminaux connectés au cloud."
+      },
+      {
+        "titre": "Des attaques Zero-Click dans Microsoft 365 Copilot permettent le vol de données",
+        "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+        "published": "2026-12-03",
+        "resume": "Trois attaques zero-click, regroupées sous le nom de ReLeak, contournent les protections d'injection de requêtes dans Microsoft 365 Copilot. Celles-ci permettent à un attaquant d'extraire des informations confidentielles des e-mails internes sans aucune interaction de la cible.",
+        "impact": "Le gestionnaire des infrastructures doit surveiller de près la sécurité des nouveaux outils d'intelligence artificielle intégrés au système d'information."
+      }
+    ]
+  },
+  {
     "date": "2026-12-03",
     "type": "daily",
     "file": "2026-12-03.md",
