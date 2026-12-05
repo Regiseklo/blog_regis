@@ -1,5 +1,48 @@
 [
   {
+    "date": "2026-12-05",
+    "type": "daily",
+    "file": "2026-12-05.md",
+    "articles": [
+      {
+        "titre": "Une faille critique de JetBrains TeamCity exploitée pour détourner des agents de build",
+        "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+        "published": "2026-12-04",
+        "resume": "Des hackers ciblent JetBrains TeamCity On-Premises en exploitant une vulnérabilité critique référencée sous le nom de CVE-2026-136858. Cette attaque vise spécifiquement à détourner les agents de build au sein des infrastructures.",
+        "impact": "L'administrateur réseau doit auditer et appliquer rapidement les correctifs sur les serveurs d'intégration continue pour empêcher le compromission des chaînes de déploiement."
+      },
+      {
+        "titre": "Google Chrome va bloquer les certificats CA ECDSA P-256 en raison d'alertes cryptographiques",
+        "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+        "published": "2026-12-04",
+        "resume": "Google a annoncé que son navigateur Chrome cessera de faire confiance aux certificats numériques émis par des autorités de certification utilisant des clés ECDSA P-256 en mars 2027. Cette décision accélère la transition de l'entreprise vers la cryptographie post-quantique.",
+        "impact": "Cette évolution oblige l'équipe infrastructure à anticiper le renouvellement et la mise à niveau des certificats de sécurité internes pour éviter des pannes de service futures."
+      },
+      {
+        "titre": "Le 'vibe hacking' : l'IA abaisse la barrière à l'entrée pour les bricoleurs et les attaquants",
+        "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+        "published": "2026-12-04",
+        "resume": "Le 'vibe hacking' assisté par l'intelligence artificielle facilite la modification d'appareils, la recherche en sécurité et l'exécution d'attaques informatiques. Gen Digital analyse comment l'IA réduit les barrières techniques et souligne la nécessité de surveiller les actions des agents IA avant leur exécution.",
+        "impact": "Face à la prolifération d'attaques automatisées plus accessibles, l'administrateur est conduit à renforcer la surveillance comportementale et la détection d'anomalies sur le réseau."
+      },
+      {
+        "titre": "Des pirates exploitent désormais des failles critiques de Veeam corrigées en août",
+        "title": "Hackers now exploiting critical Veeam flaws patched in August",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+        "published": "2026-12-04",
+        "resume": "Selon le Centre canadien pour la cybersécurité, deux vulnérabilités de sévérité critique affectant Veeam et corrigées dès le mois d'août font l'objet d'exploitations actives. Les attaquants profitent du retard dans l'application des correctifs de sécurité.",
+        "impact": "Le gestionnaire de réseau doit impérativement automatiser et prioriser le déploiement des correctifs logiciels sur les solutions de sauvegarde pour contrer l'exploitation rapide des failles connues."
+      }
+    ]
+  },
+  {
     "date": "2026-12-04",
     "type": "daily",
     "file": "2026-12-04.md",
