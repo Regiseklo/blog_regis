@@ -1,5 +1,48 @@
 [
   {
+    "date": "2026-12-06",
+    "type": "daily",
+    "file": "2026-12-06.md",
+    "articles": [
+      {
+        "titre": "Mixpanel divulgue une nouvelle faille de sécurité impactant ses clients",
+        "title": "Mixpanel discloses new security breach impacting customers",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+        "published": "2026-12-05",
+        "resume": "La plateforme d'analyse Mixpanel a subi un incident de sécurité après que des cybercriminels ont exploité une vulnérabilité dans un logiciel tiers. Cela leur a permis d'obtenir un accès non autorisé à ses systèmes informatiques.",
+        "impact": "Cet événement rappelle aux administrateurs réseaux qu'ils doivent impérativement auditer et sécuriser la chaîne d'approvisionnement logicielle ainsi que les accès tiers."
+      },
+      {
+        "titre": "Anthropic et OpenAI confirment des failles dans la cryptographie sécurisant Internet",
+        "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+        "published": "2026-12-05",
+        "resume": "Les entreprises Anthropic et OpenAI ont révélé que des chercheurs ont découvert de manière indépendante des faiblesses dans les systèmes cryptographiques actuellement utilisés pour sécuriser Internet. Ces vulnérabilités menacent la confidentialité des échanges en ligne.",
+        "impact": "Pour l'administrateur réseau, cela implique une anticipation des migrations vers de futurs standards de chiffrement post-quantique pour protéger les flux de données."
+      },
+      {
+        "titre": "GL.iNet admet l'utilisation de shells inversés sur ses routeurs lors d'une réponse à un incident",
+        "title": "GL.iNet admits using reverse shells on routers during breach response",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+        "published": "2026-12-05",
+        "resume": "L'entreprise GL.iNet a admis avoir initié des connexions de type shell inversé vers les routeurs de ses clients lors du traitement d'une cyberattaque en novembre. Elle a utilisé pour cela une adresse IP préalablement signalée comme suspecte par des chercheurs en sécurité.",
+        "impact": "Un technicien réseau doit rester extrêmement vigilant face aux méthodes de télémaintenance des équipementiers pour éviter de confondre intervention légitime et compromission."
+      },
+      {
+        "titre": "Le site Web de G.SKILL piraté pour distribuer des logiciels malveillants",
+        "title": "G.SKILL website hacked to distribute malware in software downloads",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+        "published": "2026-12-04",
+        "resume": "Le site officiel du fabricant de matériel informatique G.SKILL a été compromis par des pirates informatiques. Ces derniers ont modifié les liens de téléchargement de logiciels pour propager un malware agissant comme une porte dérobée sous Windows.",
+        "impact": "Cette menace oblige les gestionnaires d'infrastructure à renforcer le contrôle des téléchargements de logiciels et à surveiller étroitement le trafic suspect généré par les postes de travail."
+      }
+    ]
+  },
+  {
     "date": "2026-12-05",
     "type": "daily",
     "file": "2026-12-05.md",
