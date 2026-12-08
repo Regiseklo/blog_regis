@@ -1,5 +1,48 @@
 [
   {
+    "date": "2026-12-08",
+    "type": "daily",
+    "file": "2026-12-08.md",
+    "articles": [
+      {
+        "titre": "Quand aucun correctif n'est disponible : Cinq couches de protection pour contrer les attaques zero-day",
+        "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+        "published": "2026-12-08",
+        "resume": "Face aux attaques zero-day qui laissent les prestataires sans correctif immédiat, des solutions de défense en plusieurs couches sont examinées. Elles permettent de détecter les exploitations, de confiner les attaques, d'en limiter l'impact et de récupérer les systèmes.",
+        "impact": "Ce contexte pousse l'administrateur à concevoir une architecture de sécurité multicouche capable de réagir proactivement aux menaces inédites en l'absence de patch."
+      },
+      {
+        "titre": "Fortra révoque toutes les clés de licence Cobalt Strike après une cyberattaque",
+        "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+        "published": "2026-12-08",
+        "resume": "Suite à un incident qualifié d'événement de cybersécurité piloté par l'IA, la société Fortra a mis hors ligne son serveur de téléchargement de Cobalt Strike. Elle a également procédé à la révocation de l'ensemble des clés de licence.",
+        "impact": "Ce type d'événement oblige les équipes réseaux à auditer l'utilisation des outils de test d'intrusion et à renforcer la surveillance des accès légitimes détournés."
+      },
+      {
+        "titre": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM",
+        "title": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
+        "source": "CERT-FR Alertes",
+        "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/",
+        "published": "2026-12-07",
+        "resume": "Microsoft a publié un avis de sécurité concernant une vulnérabilité critique affectant Exchange Server Subscription Edition RTM. Cette faille permet à un attaquant non authentifié de provoquer une injection de code indirecte à distance et un contournement de politique.",
+        "impact": "L'administrateur réseau doit rapidement planifier l'application des correctifs de sécurité pour protéger sa messagerie contre les tentatives d'exploitation à distance."
+      },
+      {
+        "titre": "Des pirates exploitent des failles de pilotes NVIDIA lors d'une brèche sur l'hyperviseur NHN Cloud",
+        "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+        "published": "2026-12-07",
+        "resume": "L'entreprise de cloud computing NHN Cloud a confirmé une compromission de son infrastructure. Les attaquants ont réussi à s'immiscer en exploitant des vulnérabilités présentes dans les pilotes des processeurs graphiques NVIDIA.",
+        "impact": "L'administrateur doit désormais étendre sa vigilance et ses politiques de mise à jour au-delà du système d'exploitation classique, en incluant rigoureusement les pilotes matériels et les hyperviseurs."
+      }
+    ]
+  },
+  {
     "date": "2026-12-06",
     "type": "daily",
     "file": "2026-12-06.md",
