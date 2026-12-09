@@ -1,5 +1,48 @@
 [
   {
+    "date": "2026-12-09",
+    "type": "daily",
+    "file": "2026-12-09.md",
+    "articles": [
+      {
+        "titre": "Vulnérabilité dans Microsoft .NET",
+        "title": "Vulnérabilité dans Microsoft .NET (09 décembre 2026)",
+        "source": "CERT-FR Alertes",
+        "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
+        "published": "2026-12-09",
+        "resume": "Microsoft a publié un avis concernant une vulnérabilité critique surnommée NemesIIS touchant les serveurs Windows exécutant ASP.NET. Cette faille permet à un attaquant non authentifié d'exécuter du code arbitraire à distance.",
+        "impact": "Cela oblige l'administrateur réseau à appliquer en urgence les correctifs de sécurité pour empêcher la compromission des applications web et des serveurs de messagerie."
+      },
+      {
+        "titre": "Ce que les attaques d'ingénierie sociale en 2026 nous ont appris sur la sécurité des identités",
+        "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
+        "published": "2026-12-09",
+        "resume": "Les attaques par ingénierie sociale survenues en 2026 ont mis en lumière des faiblesses dans la vérification de l'identité des employés, allant de l'usurpation d'identité du support informatique à des recrutements frauduleux. Une entreprise spécialisée analyse ces leçons pour aider les organisations à renforcer leur sécurité lors de l'intégration et de la récupération de comptes.",
+        "impact": "L'administrateur réseau doit désormais intégrer des contrôles d'identité plus stricts dans les procédures d'administration et collaborer à la mise en place de politiques de vérification renforcées."
+      },
+      {
+        "titre": "Le ransomware Emperador utilise un nouvel outil SystemKiller pour désactiver la sécurité",
+        "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+        "published": "2026-12-09",
+        "resume": "Un groupe de ransomware nommé Emperador utilise un outil personnalisé signé par Microsoft, appelé SystemKiller, pour désactiver les produits de sécurité de nombreux éditeurs. Cette étape précède le chiffrement des fichiers sur les systèmes ciblés.",
+        "impact": "L'administrateur réseau doit revoir la surveillance des outils de sécurité et auditer les autorisations des signatures de code pour contrer ce type de contournement."
+      },
+      {
+        "titre": "Ivanti met en garde contre une faille critique d'exécution de code à distance dans son ITSM",
+        "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+        "published": "2026-12-09",
+        "resume": "Ivanti a publié un correctif pour une vulnérabilité de sévérité maximale affectant ses plateformes de gestion des services informatiques (ITSM). Cette faille peut être exploitée pour obtenir une exécution de code à distance sur les systèmes non mis à jour.",
+        "impact": "Cette menace pousse l'administrateur réseau à planifier des interventions de maintenance corrective immédiates sur les outils de gestion de services."
+      }
+    ]
+  },
+  {
     "date": "2026-12-08",
     "type": "daily",
     "file": "2026-12-08.md",
