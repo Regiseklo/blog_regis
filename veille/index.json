@@ -1,5 +1,48 @@
 [
   {
+    "date": "2026-12-10",
+    "type": "daily",
+    "file": "2026-12-10.md",
+    "articles": [
+      {
+        "titre": "Vulnérabilité critique dans Cisco Secure Email Gateway",
+        "title": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
+        "source": "CERT-FR Alertes",
+        "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022/",
+        "published": "2026-12-10",
+        "resume": "Une faille de sécurité critique a été découverte dans le moteur anti-pourriels de Cisco Secure Email Gateway. Elle permet à un attaquant distant non authentifié d'exécuter du code arbitraire avec les privilèges root.",
+        "impact": "Cette menace impose au technicien réseau de surveiller activement les passerelles de messagerie et de déployer rapidement les mises à jour pour éviter une compromission totale du système."
+      },
+      {
+        "titre": "Chasse aux menaces avec Wazuh pour détecter les attaques évasives",
+        "title": "Threat hunting with Wazuh: Finding threats that evade detection",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
+        "published": "2026-12-10",
+        "resume": "Les attaquants utilisent de plus en plus des outils légitimes et des identifiants volés pour contourner les défenses automatisées. La solution Wazuh explique comment la chasse proactive aux menaces permet de repérer ces intrusions.",
+        "impact": "Pour l'administrateur système et réseau, cela signifie qu'il doit intégrer des méthodes de détection proactive pour identifier les comportements anormaux qui échappent aux outils traditionnels."
+      },
+      {
+        "titre": "Vulnérabilité critique dans Fortinet FortiManager et FortiAnalyzer",
+        "title": "Vulnérabilité dans Fortinet FortiManager et FortiAnalyzer (09 décembre 2026)",
+        "source": "CERT-FR Alertes",
+        "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-021/",
+        "published": "2026-12-09",
+        "resume": "Fortinet a publié un avis de sécurité concernant une vulnérabilité critique affectant FortiManager et FortiAnalyzer. Cette faille permet à un attaquant non authentifié de contourner l'authentification et d'exécuter du code à distance.",
+        "impact": "Cela oblige l'administrateur réseau à appliquer en urgence les correctifs de sécurité sur les équipements de gestion pour empêcher un accès non autorisé à l'infrastructure."
+      },
+      {
+        "titre": "Microsoft corrige plus de 1300 failles et alerte sur un zero-day Exchange",
+        "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+        "source": "Krebs on Security",
+        "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+        "published": "2026-12-09",
+        "resume": "Microsoft a publié son deuxième plus grand Patch Tuesday pour corriger plus de 1300 failles de sécurité. L'éditeur a également averti qu'un bug zero-day non corrigé dans Outlook Web Access est activement exploité.",
+        "impact": "L'administrateur doit planifier une gestion rigoureuse et rapide des correctifs mensuels pour protéger les serveurs de messagerie et l'ensemble du parc informatique."
+      }
+    ]
+  },
+  {
     "date": "2026-12-09",
     "type": "daily",
     "file": "2026-12-09.md",
