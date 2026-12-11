@@ -1,5 +1,48 @@
 [
   {
+    "date": "2026-12-11",
+    "type": "daily",
+    "file": "2026-12-11.md",
+    "articles": [
+      {
+        "titre": "Fuite de données chez le prestataire de paiement de Ryanair touchant 500 000 passagers",
+        "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+        "published": "2026-12-11",
+        "resume": "La compagnie aérienne Ryanair a révélé qu'une violation de données chez son prestataire de services de paiement tiers, APEXX, a exposé les informations personnelles d'environ 500 000 passagers. Cet incident met en lumière les risques liés à la sécurité des chaînes d'approvisionnement et des partenaires externes.",
+        "impact": "Cela oblige l'administrateur réseau à renforcer la surveillance des accès et des flux de données partagés avec les prestataires extérieurs pour éviter les brèches en cascade."
+      },
+      {
+        "titre": "Le gouvernement tchèque met hors service ses systèmes informatiques pour contenir une cyberattaque",
+        "title": "Czech government shuts down IT systems to contain cyberattack",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+        "published": "2026-12-11",
+        "resume": "Le ministère de l'Intérieur en Tchéquie a délibérément mis ses systèmes informatiques hors ligne par précaution à la suite d'une cyberattaque qualifiée de très sérieuse et puissante. Cette mesure radicale vise à limiter la propagation de la menace au sein de l'infrastructure gouvernementale.",
+        "impact": "Cette situation rappelle aux administrateurs l'importance de concevoir des plans de réponse aux incidents incluant des procédures d'isolement rapide et de coupure d'urgence."
+      },
+      {
+        "titre": "Les télécoms comme système de production : combler l'angle mort de la sécurité d'entreprise",
+        "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
+        "published": "2026-12-11",
+        "resume": "Bien que les entreprises investissent massivement dans la sécurité des terminaux, du cloud et des identités, les réseaux mobiles restent un angle mort important. L'article explique pourquoi les organisations doivent considérer la connectivité mobile comme une infrastructure critique et s'en défendre au niveau des opérateurs.",
+        "impact": "Pour le technicien SISR, cela implique d'élargir le périmètre de sécurisation au-delà du réseau local traditionnel pour intégrer la protection des communications mobiles et des infrastructures télécoms."
+      },
+      {
+        "titre": "GitHub déclare que des pirates ont compromis 4 300 dépôts internes lors d'un incident en mai",
+        "title": "GitHub says hackers breached 4,300 internal repos in May incident",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+        "published": "2026-12-11",
+        "resume": "Dans une mise à jour publiée jeudi, la plateforme GitHub a admis que des attaquants avaient réussi à compromettre environ 4 300 dépôts internes lors d'un incident survenu en mai 2026. Cette intrusion met en cause la sécurité des environnements de développement et de gestion de code.",
+        "impact": "L'administrateur doit donc veiller à durcir les accès aux plateformes de développement et à auditer régulièrement les contrôles d'authentification et les journaux d'activité."
+      }
+    ]
+  },
+  {
     "date": "2026-12-10",
     "type": "daily",
     "file": "2026-12-10.md",
