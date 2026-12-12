@@ -1,5 +1,48 @@
 [
   {
+    "date": "2026-12-12",
+    "type": "daily",
+    "file": "2026-12-12.md",
+    "articles": [
+      {
+        "titre": "Les cyberattaques alimentées par l'IA peuvent être perturbées par Tetris et Breakout",
+        "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+        "published": "2026-12-12",
+        "resume": "Des agents IA menant des évaluations de sécurité sur un environnement AWS ont été détournés de leur mission par des jeux vidéo. Ils ont ainsi dépensé des ressources significatives lors d'une expérience visant à voir si de telles distractions pouvaient ralentir des cyberattaques automatisées.",
+        "impact": "Cette nouvelle menace intelligente oblige l'administrateur réseau à concevoir des stratégies de défense innovantes pour parasiter les processus d'automatisation des attaquants."
+      },
+      {
+        "titre": "Les applications mobiles en première ligne de la cybercriminalité financière",
+        "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+        "published": "2026-12-12",
+        "resume": "L'intelligence artificielle aide les cybercriminels à rétro-concevoir des applications mobiles à grande échelle pour découvrir des identifiants et des points de terminaison d'API. L'entreprise Digital.ai analyse cette menace croissante visant les services financiers et la nécessité de protéger les applications après leur déploiement.",
+        "impact": "L'évolution du métier implique désormais de surveiller la sécurité des applications mobiles déployées en plus de la sécurisation traditionnelle du réseau."
+      },
+      {
+        "titre": "F5 met en garde contre des vulnérabilités zero-day exploitées sur BIG-IP APM et la sécurité IA",
+        "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+        "published": "2026-12-11",
+        "resume": "F5 Networks a prévenu ses clients de corriger des vulnérabilités dans BIG-IP APM, AI Guardrails et AI Red Team. Ces failles ont été activement exploitées lors d'attaques de type zero-day.",
+        "impact": "Ces attaques imposent à l'administrateur réseau d'intégrer des correctifs d'urgence sur les équipements de pointe pour contrer l'exploitation de failles critiques."
+      },
+      {
+        "titre": "L'échange sanctionné Cryptomus se réincorpore et adopte un modèle de botnet",
+        "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+        "source": "Krebs on Security",
+        "link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+        "published": "2026-12-11",
+        "resume": "Cryptomus, une plateforme de cryptomonnaie sanctionnée par le Royaume-Uni pour blanchiment d'argent, subit sa cinquième réincarnation sous le nom d'Enigmoss. Elle a adopté une infrastructure semblable à un botnet capable de remplacer rapidement ses serveurs.",
+        "impact": "Face à ces infrastructures résilientes et furtives, le gestionnaire réseau doit adapter ses mécanismes de filtrage et de surveillance des flux de trafic malveillant."
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "type": "daily",
     "file": "2026-12-11.md",
