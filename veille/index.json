@@ -1,5 +1,39 @@
 [
   {
+    "date": "2026-12-13",
+    "type": "daily",
+    "file": "2026-12-13.md",
+    "articles": [
+      {
+        "titre": "Cloudflare va arrêter son service DNS 1.1.1.1 en Belgique le 2 janvier",
+        "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+        "published": "2026-12-13",
+        "resume": "Cloudflare retire son résolveur DNS public 1.1.1.1 de Belgique suite à une décision de justice. Cette décision fait suite à l'obligation de bloquer l'accès à des sites web enfreignant le droit d'auteur.",
+        "impact": "Cela oblige l'administrateur réseau à reconfigurer rapidement les résolveurs DNS alternatifs pour maintenir la continuité des services de résolution au sein de l'infrastructure."
+      },
+      {
+        "titre": "Des failles critiques non corrigées dans la bibliothèque Python orjson permettent l'exécution de code",
+        "title": "Unpatched critical orjson Python library flaws allow code execution",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+        "published": "2026-12-11",
+        "resume": "Plusieurs vulnérabilités critiques dans orjson, une bibliothèque Python populaire pour le traitement des données JSON, restent sans correctif. Les attaquants peuvent les exploiter pour élever leurs privilèges et exécuter du code arbitraire.",
+        "impact": "Pour le gestionnaire de réseau, cela nécessite un audit strict des scripts internes et des applications basées sur Python afin de détecter et d'isoler l'utilisation de composants vulnérables."
+      },
+      {
+        "titre": "Des pirates auraient infiltré le Cybercommand américain et visé le Pentagone",
+        "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+        "published": "2026-12-11",
+        "resume": "Des attaquants inconnus ont récemment pénétré dans le Cybercommand des États-Unis (USCYBERCOM). Cette entité coordonne les opérations cybernétiques militaires et défend les réseaux du Département de la Défense.",
+        "impact": "Cet incident démontre qu'aucun réseau n'est impénétrable, incitant les administrateurs à renforcer sans cesse la surveillance et le cloisonnement de leurs systèmes les plus sensibles."
+      }
+    ]
+  },
+  {
     "date": "2026-12-12",
     "type": "daily",
     "file": "2026-12-12.md",
