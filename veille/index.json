@@ -1,5 +1,48 @@
 [
   {
+    "date": "2026-12-14",
+    "type": "daily",
+    "file": "2026-12-14.md",
+    "articles": [
+      {
+        "titre": "Le ransomware Akira perturbé lors d'une opération internationale contre 300 serveurs et domaines",
+        "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+        "published": "2026-12-14",
+        "resume": "Une opération policière internationale a visé le groupe de ransomware Akira, entraînant l'arrestation d'un suspect en Roumanie. De plus, plus de 300 serveurs et domaines ainsi que des millions d'euros en cryptomonnaie et monnaie fiduciaire ont été saisis ou perturbés.",
+        "impact": "Cette action policière d'envergure rappelle aux administrateurs réseau la nécessité de suivre de près les menaces mondiales pour adapter leurs stratégies de défense périmétrique."
+      },
+      {
+        "titre": "La sauvegarde est désormais un contrôle de sécurité : construire la pile MSP 2027",
+        "title": "Backup is now a security control: Building the 2027 MSP stack",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
+        "published": "2026-12-14",
+        "resume": "Les attaquants de ransomwares ciblent l'infrastructure de sauvegarde afin d'anéantir toute option de restauration avant de chiffrer les systèmes. Kaseya explique pourquoi les prestataires de services gérés (MSP) doivent traiter les sauvegardes comme un contrôle de sécurité fondamental.",
+        "impact": "Pour l'administrateur réseau, cela implique de concevoir l'architecture des sauvegardes non plus comme une simple tâche d'exploitation, mais comme un élément de sécurité critique nécessitant une protection renforcée."
+      },
+      {
+        "titre": "Une faille de Microsoft 365 permet à des pirates d'usurper plus de 100 marques dans des e-mails de hameçonnage",
+        "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+        "published": "2026-12-14",
+        "resume": "Des attaquants ont envoyé plus de 10 millions d'e-mails de phishing en usurpant des marques célèbres tout en passant les contrôles d'authentification de Microsoft 365. Cette campagne a exploité une vulnérabilité du service baptisée SoftSeal.",
+        "impact": "Ce type de contournement oblige les équipes réseaux et systèmes à renforcer les politiques de filtrage des messageries et à surveiller activement les nouveaux vecteurs d'attaque par usurpation d'identité."
+      },
+      {
+        "titre": "Microsoft rappelle que Windows Server 2016 arrive en fin de support le mois prochain",
+        "title": "Microsoft: Windows Server 2016 reaches end of support next month",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
+        "published": "2026-12-14",
+        "resume": "Microsoft a rappelé aux administrateurs que Windows Server 2016 cessera de recevoir des mises à jour de sécurité dès le mois prochain. Cette échéance marque la fin du support officiel pour ce système d'exploitation.",
+        "impact": "Cette transition impose aux administrateurs de planifier d'urgence la migration ou la sécurisation renforcée des serveurs exécutant encore cet OS pour éviter les expositions aux vulnérabilités non corrigées."
+      }
+    ]
+  },
+  {
     "date": "2026-12-13",
     "type": "daily",
     "file": "2026-12-13.md",
