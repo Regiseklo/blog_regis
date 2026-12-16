@@ -5,40 +5,40 @@
     "file": "2026-12-16.md",
     "articles": [
       {
-        "titre": "Une attaque propulsée par l'IA pirate les mises à jour DEUTZ SerDia pour diffuser un voleur d'informations",
-        "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+        "titre": "La CISA avertit qu'une faille critique de VMware vCenter Server est exploitée lors d'attaques",
+        "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
         "source": "BleepingComputer",
-        "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-        "published": "2026-12-15",
-        "resume": "Des centaines d'organisations ont été touchées par une attaque de la chaîne d'approvisionnement qui a compromis l'infrastructure de mise à jour du logiciel SerDia. Cette attaque a permis de diffuser des logiciels malveillants conçus pour voler des informations.",
-        "impact": "L'administrateur réseau doit désormais surveiller de près la sécurité des infrastructures de mise à jour logicielles tierces pour contrer les menaces d'attaques sur la chaîne d'approvisionnement."
+        "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+        "published": "2026-12-16",
+        "resume": "La CISA prévient que des attaquants exploitent des vulnérabilités critiques dans VMware vCenter Server et ONLYOFFICE Workspace. Ces failles permettent d'obtenir un accès non authentifié et d'exécuter des commandes arbitraires.",
+        "impact": "L'administrateur réseau doit immédiatement auditer et patcher ses infrastructures de virtualisation pour bloquer les tentatives d'intrusion."
       },
       {
-        "titre": "Un kit de phishing pirate 2 800 comptes Microsoft 365 lors d'attaques automatisées",
-        "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+        "titre": "Allstate impute des pannes de service à des cyberattaques pilotées par l'IA",
+        "title": "Allstate blames service disruptions on AI-driven cyberattacks",
         "source": "BleepingComputer",
-        "link": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
-        "published": "2026-12-15",
-        "resume": "Un kit de phishing nommé Hostile Harbor a été utilisé pour automatiser le piratage de plus de 2 800 comptes Microsoft 365 à travers 265 organisations. L'outil a permis d'établir un accès persistant en seulement 18 secondes.",
-        "impact": "Pour l'administrateur réseau, cela implique de renforcer la surveillance des accès et l'authentification sur les solutions cloud pour contrer la vitesse d'exécution des attaques automatisées."
+        "link": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+        "published": "2026-12-16",
+        "resume": "La société Allstate a attribué d'importantes pannes de service à des cyberattaques orchestrées par l'intelligence artificielle. Ces perturbations ont débuté à la mi-novembre dans l'une des plus grandes compagnies d'assurance américaines.",
+        "impact": "Ce type d'incident oblige l'équipe réseau et sécurité à revoir ses stratégies de défense face à l'automatisation rapide et agressive des menaces."
       },
       {
-        "titre": "Sécurité cloud : les identifiants peuvent être renouvelés, mais pas la confiance",
-        "title": "Cloud security: Credentials can be rotated, but trust can't",
-        "source": "BleepingComputer",
-        "link": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
-        "published": "2026-12-15",
-        "resume": "L'incident de sécurité HCP Terraform met en lumière les risques des environnements cloud qui font confiance à des plateformes CI/CD externes pour émettre des identifiants. L'article explique que la simple rotation des identifiants est insuffisante et qu'il faut examiner et restreindre les relations de confiance fédérées.",
-        "impact": "L'administrateur réseau est amené à revoir la configuration des accès fédérés et la gestion des délégations de confiance avec les plateformes tierces dans le cloud."
+        "titre": "Les outils d'attaque par IA font un appel de marge sur la dette technique",
+        "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+        "source": "Krebs on Security",
+        "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+        "published": "2026-12-16",
+        "resume": "La prolifération récente de plateformes de cyberattaques basées sur l'IA a provoqué de nombreuses pannes et fuites de données aux États-Unis. Ces outils simplifient les intrusions en exploitant la dette technique plutôt que de nouveaux zero-days.",
+        "impact": "Pour le technicien SISR, la gestion rigoureuse des correctifs et la réduction de la dette technique deviennent la priorité absolue face à ces nouveaux modes opératoires."
       },
       {
-        "titre": "Des pirates automatisent l'exploitation de NemesIIS avec des logiciels malveillants auto-propageants",
-        "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+        "titre": "Des pirates s'introduisent dans la passerelle de paiement Redsys et exposent 500 000 cartes de crédit",
+        "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
         "source": "BleepingComputer",
-        "link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+        "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
         "published": "2026-12-15",
-        "resume": "De nouvelles attaques utilisent des logiciels malveillants capables de se propager seuls pour analyser et exploiter les systèmes Microsoft IIS et ASP.NET vulnérables. Cette faille critique est suivie sous la référence CVE-2026-142748.",
-        "impact": "L'administrateur réseau doit intégrer le déploiement rapide des correctifs et la sécurisation proactive des serveurs Web contre les menaces de propagation automatique."
+        "resume": "Le processeur de paiement espagnol Redsys a révélé qu'une partie de sa passerelle de paiement e-commerce avait été compromise. Cette cyberattaque a conduit à l'exposition des données de 500 000 cartes bancaires.",
+        "impact": "Un tel événement rappelle aux administrateurs la nécessité absolue de cloisonner les réseaux et de renforcer la surveillance des flux transactionnels."
       }
     ]
   },
