@@ -1,5 +1,48 @@
 [
   {
+    "date": "2026-12-18",
+    "type": "daily",
+    "file": "2026-12-18.md",
+    "articles": [
+      {
+        "titre": "SonicWall met en garde contre une faille critique SMA1000 ciblée par des attaques",
+        "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+        "published": "2026-12-18",
+        "resume": "SonicWall a prévenu ses clients que des attaquants exploitent activement une vulnérabilité critique de contournement d'authentification sur les boîtiers SMA1000. Un correctif a été publié pour résoudre ce problème.",
+        "impact": "Cette menace pousse l'administrateur à auditer l'accès distant et à déployer en urgence les mises à jour pour protéger le réseau contre les connexions non autorisées."
+      },
+      {
+        "titre": "Vulnérabilité dans Cisco ASA et FTD",
+        "title": "Vulnérabilité dans Cisco ASA et FTD (17 décembre 2026)",
+        "source": "CERT-FR Alertes",
+        "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023/",
+        "published": "2026-12-17",
+        "resume": "Cisco a publié un avis de sécurité concernant une vulnérabilité critique affectant le serveur Web VPN des équipements Secure Firewall ASA et FTD. Cette faille permet à un attaquant non authentifié d'exploiter le système.",
+        "impact": "Cela oblige l'administrateur réseau à appliquer rapidement les correctifs de sécurité sur les pare-feux et les équipements VPN pour bloquer les tentatives d'intrusion."
+      },
+      {
+        "titre": "Redis subit une faille de sécurité exposant des sauvegardes de bases de données clients",
+        "title": "Redis suffers security breach exposing customer database backups",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+        "published": "2026-12-17",
+        "resume": "Redis a révélé un incident de sécurité au cours duquel des attaquants ont obtenu un accès non autorisé à son infrastructure de développement et de diffusion de logiciels. Des sauvegardes ont ainsi été exposées.",
+        "impact": "Pour l'administrateur, cela souligne la nécessité de surveiller étroitement la chaîne d'approvisionnement logicielle et l'intégrité des composants utilisés dans l'infrastructure."
+      },
+      {
+        "titre": "PHP corrige deux failles critiques d'exécution de code à distance dans Apache mod_php",
+        "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+        "published": "2026-12-17",
+        "resume": "L'équipe de développement de PHP a publié des mises à jour pour corriger plusieurs vulnérabilités, dont deux failles critiques. Celles-ci permettent à des attaquants non authentifiés d'exécuter du code à distance sur les serveurs Web Apache.",
+        "impact": "L'administrateur réseau et système doit planifier la mise à jour des environnements web pour prévenir la prise de contrôle potentielle des serveurs par des acteurs malveillants."
+      }
+    ]
+  },
+  {
     "date": "2026-12-17",
     "type": "daily",
     "file": "2026-12-17.md",
