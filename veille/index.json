@@ -1,5 +1,48 @@
 [
   {
+    "date": "2026-12-19",
+    "type": "daily",
+    "file": "2026-12-19.md",
+    "articles": [
+      {
+        "titre": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000",
+        "title": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)",
+        "source": "CERT-FR Alertes",
+        "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/",
+        "published": "2026-12-18",
+        "resume": "SonicWall a publié un avis de sécurité concernant une vulnérabilité critique référencée CVE-2026-152654. Celle-ci permet à un attaquant distant non authentifié de contourner le mécanisme d'authentification de l'interface de programmation REST.",
+        "impact": "L'administrateur réseau doit appliquer d'urgence les correctifs de sécurité sur les équipements d'accès distant pour contrer les risques de contournement d'authentification."
+      },
+      {
+        "titre": "Des géants de l'énergie polonais touchés par des cyberattaques perturbant les ventes en station-service",
+        "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+        "published": "2026-12-18",
+        "resume": "Deux grandes entreprises énergétiques polonaises, Orlen et Tauron, ont été la cible de cyberattaques. Ces incidents ont directement perturbé leurs opérations et risquent d'avoir compromis des données.",
+        "impact": "Ce type d'attaque oblige le technicien réseaux à renforcer la surveillance des flux industriels et à cloisonner plus strictement les infrastructures critiques."
+      },
+      {
+        "titre": "Nouvelle vulnérabilité Barracuda ESG exploitée dans des attaques zero-day",
+        "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+        "published": "2026-12-18",
+        "resume": "Barracuda Networks a diffusé des correctifs de sécurité pour remédier à une faille affectant sa passerelle de sécurité de messagerie (ESG). Cette vulnérabilité a été activement exploitée dans le cadre d'attaques par injection de commandes.",
+        "impact": "Pour l'administrateur système, la gestion des passerelles de messagerie requiert désormais une réactivité accrue face à l'exploitation rapide de failles zero-day."
+      },
+      {
+        "titre": "1Password attribue sa faille de sécurité de novembre à un faux entretien d'embauche",
+        "title": "1Password links November security breach to fake job interview",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+        "published": "2026-12-18",
+        "resume": "La société 1Password a révélé que les attaquants responsables du vol de données en novembre ont infiltré l'ordinateur personnel d'un de ses développeurs. Cette infection initiale a eu lieu par le biais d'un faux processus de recrutement.",
+        "impact": "L'évolution du métier impose à l'équipe réseau d'intégrer la sensibilisation à la sécurité des postes de travail personnels face aux techniques d'ingénierie sociale."
+      }
+    ]
+  },
+  {
     "date": "2026-12-18",
     "type": "daily",
     "file": "2026-12-18.md",
