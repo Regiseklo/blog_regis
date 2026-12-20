@@ -1,5 +1,48 @@
 [
   {
+    "date": "2026-12-20",
+    "type": "daily",
+    "file": "2026-12-20.md",
+    "articles": [
+      {
+        "titre": "De faux correctifs dans OpenAI Codex et Claude Code sur GitHub propagent des logiciels malveillants",
+        "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+        "published": "2026-12-19",
+        "resume": "Des attaquants répondent aux rapports de bugs sur GitHub avec de faux correctifs sur mesure qui incitent les utilisateurs à exécuter une commande PowerShell. Ces commentaires malveillants sont apparus sur des projets tels que les référentiels Codex d'OpenAI et Claude Code d'Anthropic.",
+        "impact": "L'administrateur réseau doit sensibiliser les équipes techniques aux risques d'ingénierie sociale ciblant les plateformes de développement et les outils d'IA."
+      },
+      {
+        "titre": "La violation de données chez Quest Diagnostics expose les informations de santé de 2,45 millions de patients",
+        "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+        "published": "2026-12-18",
+        "resume": "Le géant des laboratoires cliniques Quest Diagnostics a confirmé qu'une violation de données divulguée en octobre a exposé les informations personnelles et médicales de près de 2,45 millions de personnes. Cet incident met en lumière les risques persistants pesant sur les bases de données de santé.",
+        "impact": "Pour un administrateur en charge de la sécurité, cela renforce la nécessité d'auditer étroitement l'accès aux bases de données critiques et de surveiller les exfiltrations."
+      },
+      {
+        "titre": "Une attaque par canal auxiliaire pourrait fuiter les données de coffre-fort 1Password vers n'importe quel site",
+        "title": "Side-channel attack could leak 1Password vault data to any site",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+        "published": "2026-12-18",
+        "resume": "Une vulnérabilité présente dans l'extension de navigateur 1Password, dans sa configuration par défaut, permet de divulguer des adresses e-mail, des noms d'utilisateurs et des cartes de crédit. Cette fuite affecte n'importe quel site web visité lorsque le coffre-fort de mots de passe est déverrouillé.",
+        "impact": "Ce type de faille oblige les gestionnaires d'infrastructure à revoir la politique de déploiement et de configuration des extensions de navigateur sur les postes de travail."
+      },
+      {
+        "titre": "Les chatbots représentent votre première ligne de défense et votre plus grand risque",
+        "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+        "published": "2026-12-18",
+        "resume": "Les chatbots propulsés par l'IA peuvent enfreindre les politiques de l'entreprise, divulguer des informations sensibles et créer des risques réglementaires, même face à des utilisateurs bien intentionnés. Anaconda souligne ainsi la nécessité d'instaurer des tests de sécurité automatisés.",
+        "impact": "L'évolution du métier implique désormais d'intégrer la gouvernance et le contrôle continu de la sécurité des outils d'intelligence artificielle déployés au sein du réseau."
+      }
+    ]
+  },
+  {
     "date": "2026-12-19",
     "type": "daily",
     "file": "2026-12-19.md",
