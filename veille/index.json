@@ -1,5 +1,48 @@
 [
   {
+    "date": "2026-12-21",
+    "type": "daily",
+    "file": "2026-12-21.md",
+    "articles": [
+      {
+        "titre": "L'opérateur ferroviaire européen Eurostar dévoile une violation de données",
+        "title": "European railway operator Eurostar discloses data breach",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+        "published": "2026-12-21",
+        "resume": "L'opérateur du plus grand réseau ferroviaire à grande vitesse d'Europe de l'Ouest, Eurostar, a révélé une violation de données. Des pirates ont dérobé les informations d'un nombre non divulgué de clients.",
+        "impact": "Cela rappelle à l'administrateur réseau la nécessité de surveiller en continu les flux de données pour détecter rapidement les exfiltrations."
+      },
+      {
+        "titre": "Une faille critique de Keycloak serait exploitée pour pirater des comptes",
+        "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+        "published": "2026-12-21",
+        "resume": "Une vulnérabilité critique de contournement d'authentification dans Keycloak serait activement exploitée lors d'attaques. Elle permet aux cybercriminels de prendre le contrôle de comptes d'utilisateurs, y compris ceux d'administrateurs, sans connaître leurs mots de passe ni passer la double authentification.",
+        "impact": "Pour l'administrateur réseau, cela souligne l'urgence absolue d'appliquer les correctifs de sécurité sur les systèmes d'authentification centralisés."
+      },
+      {
+        "titre": "Un hacker condamné pour des attaques soutenues par la Russie contre le secteur énergétique américain",
+        "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+        "published": "2026-12-20",
+        "resume": "Un pirate informatique a écopé d'une peine de 100 mois de prison pour avoir collaboré avec un groupe d'attaquants parrainé par l'État russe. Il a infiltré et perturbé des systèmes dans des installations d'infrastructure pétrolière et gazières aux États-Unis.",
+        "impact": "Cette situation pousse l'administrateur réseau à renforcer la segmentation et la protection des infrastructures critiques face aux menaces étatiques."
+      },
+      {
+        "titre": "FreshBooks met sa plateforme de comptabilité hors ligne après une menace de sécurité",
+        "title": "FreshBooks takes accounting platform offline after security threat",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+        "published": "2026-12-18",
+        "resume": "La plateforme de comptabilité et de facturation cloud FreshBooks a mis ses systèmes hors ligne après avoir détecté une menace de sécurité. Cette coupure a laissé les clients dans l'incapacité d'accéder à leurs comptes pendant plus de 24 heures.",
+        "impact": "Un tel incident oblige l'administrateur réseau à valider l'efficacité des procédures de réponse aux incidents et de mise en quarantaine rapide."
+      }
+    ]
+  },
+  {
     "date": "2026-12-20",
     "type": "daily",
     "file": "2026-12-20.md",
