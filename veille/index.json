@@ -1,5 +1,48 @@
 [
   {
+    "date": "2026-12-22",
+    "type": "daily",
+    "file": "2026-12-22.md",
+    "articles": [
+      {
+        "titre": "Ivanti ferme ses services cloud ITSM suite à une cyberattaque pilotée par l'IA",
+        "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+        "published": "2026-12-22",
+        "resume": "Ivanti a suspendu l'ensemble de ses environnements cloud ITSM lundi pour réagir à une cyberattaque propulsée par l'intelligence artificielle. L'attaque a d'abord touché la région du centre de données de Washington.",
+        "impact": "L'administrateur réseau doit désormais surveiller de près la sécurité des infrastructures cloud face à des vecteurs d'attaque automatisés par IA."
+      },
+      {
+        "titre": "Menace associée aux environnements agentiques offensifs et recommandations",
+        "title": "Menace associée aux environnements agentiques offensifs et recommandations (21 décembre 2026)",
+        "source": "CERT-FR Menaces",
+        "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/",
+        "published": "2026-12-21",
+        "resume": "Les autorités ont constaté une augmentation des incidents de sécurité en 2026 liés à l'utilisation par les attaquants d'outils exploitant l'intelligence artificielle. Ces environnements agentiques offensifs représentent de nouvelles méthodes d'attaque automatisées.",
+        "impact": "Cela oblige les administrateurs réseau à intégrer l'intelligence artificielle défensive pour contrer ces menaces automatisées et plus rapides."
+      },
+      {
+        "titre": "Des attaques ARTEX alimentées par l'IA ciblent les fabricants de puces américains et les agences fédérales",
+        "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+        "published": "2026-12-21",
+        "resume": "Une opération attribuée aux intérêts de la Chine utilise le cadre offensif ARTEX pour cibler des fabricants de semi-conducteurs, des organisations fédérales et des entités médiatiques aux États-Unis. Ces attaques sophistiquées exploitent des technologies avancées.",
+        "impact": "Pour le technicien réseau, cela implique de renforcer la segmentation et la surveillance des flux pour protéger les secteurs d'infrastructure critique."
+      },
+      {
+        "titre": "LastPass met en garde contre de nouvelles attaques de phishing ciblant les mots de passe maîtres",
+        "title": "LastPass warns of new phishing attacks targeting master passwords",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+        "published": "2026-12-21",
+        "resume": "LastPass prévient ses utilisateurs au sujet d'une campagne de phishing active qui cible les mots de passe maîtres ainsi que les codes d'authentification multifacteur. Les messages frauduleux se font passer pour des notifications de sécurité légitimes.",
+        "impact": "Le gestionnaire de réseau doit sensibiliser les utilisateurs aux nouvelles techniques d'ingénierie sociale qui contournent les authentifications traditionnelles."
+      }
+    ]
+  },
+  {
     "date": "2026-12-21",
     "type": "daily",
     "file": "2026-12-21.md",
