@@ -1,5 +1,48 @@
 [
   {
+    "date": "2026-12-24",
+    "type": "daily",
+    "file": "2026-12-24.md",
+    "articles": [
+      {
+        "titre": "Microsoft partage des mesures d'atténuation pour une faille SMB non corrigée dans Windows",
+        "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+        "published": "2026-12-24",
+        "resume": "Microsoft a prévenu ses clients concernant une vulnérabilité non corrigée dans le protocole SMB permettant aux attaquants de manipuler des fichiers partagés. Cette faille donne la possibilité de lire, modifier ou supprimer des données sans disposer d'identifiants valides.",
+        "impact": "Un administrateur réseau doit appliquer rapidement les solutions palliatives proposées pour sécuriser les partages de fichiers face à cette menace active."
+      },
+      {
+        "titre": "MongoDB avertit d'une faille critique permettant la réinitialisation du mot de passe administrateur",
+        "title": "MongoDB warns of critical flaw enabling admin password resets",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+        "published": "2026-12-24",
+        "resume": "MongoDB a émis une alerte concernant une vulnérabilité critique dans Ops Manager. Cette brèche permet potentiellement à des attaquants de réinitialiser le mot de passe du compte Global Owner et d'obtenir des privilèges administratifs complets.",
+        "impact": "La gestion des accès et des privilèges sur les outils de supervision exige désormais une vigilance accrue de la part des équipes en charge des infrastructures."
+      },
+      {
+        "titre": "InfraTrust met en garde contre des failles de dispositifs réseau exploitées et des attaques pilotées par l'IA",
+        "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+        "published": "2026-12-23",
+        "resume": "Un rapport de sécurité d'Eclypsium met en garde contre des attaques ciblant des équipements réseau de marques comme Fortinet, F5, Cisco et Palo Alto Networks. Les cybercriminels utilisent de plus en plus des agents dopés à l'intelligence artificielle pour exploiter ces vulnérabilités.",
+        "impact": "Ce type d'évolution technologique oblige l'administrateur à renforcer la surveillance et la mise à jour constante des passerelles et équipements d'infrastructure."
+      },
+      {
+        "titre": "Le W3C réinitialise tous les mots de passe de ses comptes après une intrusion dans ses systèmes",
+        "title": "W3C resets all account passwords after hackers breach its systems",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+        "published": "2026-12-23",
+        "resume": "Le World Wide Web Consortium a révélé une faille de sécurité ayant exposé des identifiants, des bases de données internes, des e-mails ainsi que du code source. Suite à cet incident, l'organisation a procédé à une réinitialisation générale des mots de passe.",
+        "impact": "Les professionnels des réseaux doivent intégrer la gestion des crises post-intrusion et la rotation générale des accréditations dans leurs procédures opérationnelles."
+      }
+    ]
+  },
+  {
     "date": "2026-12-23",
     "type": "daily",
     "file": "2026-12-23.md",
