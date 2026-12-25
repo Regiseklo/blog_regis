@@ -1,5 +1,48 @@
 [
   {
+    "date": "2026-12-25",
+    "type": "daily",
+    "file": "2026-12-25.md",
+    "articles": [
+      {
+        "titre": "Multiples vulnérabilités dans les produits Papercut",
+        "title": "Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
+        "source": "CERT-FR Alertes",
+        "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
+        "published": "2026-12-24",
+        "resume": "L'éditeur PaperCut a annoncé une mise à jour de sécurité importante pour ses produits PaperCut NG et MF suite à la découverte de multiples vulnérabilités. Les détails techniques et les identifiants CVE doivent être publiés avec le correctif.",
+        "impact": "Cette situation oblige l'administrateur réseau à planifier des interventions rapides pour appliquer les correctifs de sécurité dès leur sortie afin de protéger l'infrastructure."
+      },
+      {
+        "titre": "Une fuite de données de santé à Singapour touche 1,1 million de personnes",
+        "title": "Singapore healthcare data breach impacts 1.1 million people",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+        "published": "2026-12-24",
+        "resume": "L'organisation NHG Health a révélé une fuite de données personnelles touchant environ 1,1 million de personnes. Le ministre de la Santé a indiqué que les cybercriminels auraient pu utiliser des outils d'intelligence artificielle lors de cette attaque.",
+        "impact": "Face à l'utilisation croissante de l'intelligence artificielle par les attaquants, l'administrateur réseau doit intégrer de nouvelles méthodes de défense comportementale pour contrer ces menaces automatisées."
+      },
+      {
+        "titre": "KFC Japon avertit d'une violation de données touchant jusqu'à 17,45 millions de clients",
+        "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+        "published": "2026-12-24",
+        "resume": "KFC Japon a déclaré que des pirates informatiques avaient compromis un service d'analyse de données cloud tiers utilisé par l'entreprise. Cet incident a entraîné l'exposition d'informations personnelles appartenant aux utilisateurs de l'application.",
+        "impact": "L'administrateur réseau doit désormais renforcer la surveillance et le contrôle des accès aux services cloud tiers interconnectés au système d'information."
+      },
+      {
+        "titre": "Des agences australiennes suspendent leurs services en ligne pendant les vacances pour contrer les hackers",
+        "title": "Australian agencies pause online services over holidays to thwart hackers",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+        "published": "2026-12-23",
+        "resume": "Plusieurs agences fédérales australiennes ont décidé de mettre hors ligne certains de leurs services numériques pendant les fêtes de fin d'année. Cette mesure a été prise à titre de précaution face aux risques cybernétiques.",
+        "impact": "Pour un administrateur réseau, cela illustre la nécessité de savoir appliquer des procédures d'arrêt ou d'isolation temporaire des services critiques en période de forte vulnérabilité."
+      }
+    ]
+  },
+  {
     "date": "2026-12-24",
     "type": "daily",
     "file": "2026-12-24.md",
