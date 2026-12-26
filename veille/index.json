@@ -1,5 +1,48 @@
 [
   {
+    "date": "2026-12-26",
+    "type": "daily",
+    "file": "2026-12-26.md",
+    "articles": [
+      {
+        "titre": "Google découvre une porte dérobée vieille d'un an dans Anacron affectant Debian, Ubuntu et Kali Linux",
+        "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+        "published": "2026-12-25",
+        "resume": "Des chercheurs en sécurité de Google ont découvert une porte dérobée cachée depuis un an dans les paquets Anacron de Debian. Cette faille permettait à des acteurs malveillants disposant d'un accès limité d'élever leurs privilèges au niveau root.",
+        "impact": "Cela oblige l'administrateur réseau à renforcer la surveillance des packages système et à auditer régulièrement les composants logiciels critiques pour contrer les portes dérobées."
+      },
+      {
+        "titre": "Les serveurs PaperCut NG et MF ciblés par des attaques zero-day assistées par IA",
+        "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+        "published": "2026-12-24",
+        "resume": "L'entreprise PaperCut prévient que des pirates informatiques utilisent des outils d'intelligence artificielle pour exploiter des chaînes complexes de vulnérabilités. Ces attaques visent directement les serveurs NG et MF connectés à Internet.",
+        "impact": "Cette menace pousse l'administrateur à intégrer l'IA dans sa stratégie de défense et à appliquer en urgence les correctifs sur les serveurs exposés."
+      },
+      {
+        "titre": "Les sites de DigiCert et Barnes & Noble compromis pour voler des cartes de crédit",
+        "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+        "published": "2026-12-23",
+        "resume": "Des pirates ont compromis des scripts tiers utilisés par des entreprises comme DigiCert et Barnes & Noble. Ils ont ainsi planté du code malveillant qui a dérobé les données de cartes de paiement sur la page de paiement de DigiCert.",
+        "impact": "Cet incident démontre la nécessité pour l'administrateur de surveiller étroitement la sécurité des scripts et des services tiers intégrés dans l'infrastructure de l'entreprise."
+      },
+      {
+        "titre": "La place de marché de jeux itch.io divulgue une violation de données touchant les premiers utilisateurs",
+        "title": "Game marketplace itch.io discloses data breach affecting early users",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+        "published": "2026-12-23",
+        "resume": "La plateforme de jeux indépendants itch.io a révélé une violation de données après le vol d'informations concernant des comptes enregistrés avant avril 2015. Le code source du site web a également été dérobé à partir d'un serveur plus ancien.",
+        "impact": "Face à ce type de compromission, l'administrateur doit veiller à identifier, isoler et moderniser rapidement les serveurs obsolètes encore présents dans le réseau."
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "type": "daily",
     "file": "2026-12-25.md",
