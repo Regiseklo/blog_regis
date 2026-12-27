@@ -1,5 +1,39 @@
 [
   {
+    "date": "2026-12-27",
+    "type": "daily",
+    "file": "2026-12-27.md",
+    "articles": [
+      {
+        "titre": "Orlando Health confirme qu'une cyberattaque alimentée par l'IA ARTEX a provoqué des perturbations",
+        "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+        "published": "2026-12-26",
+        "resume": "Le système de santé floridien Orlando Health a confirmé que ses récents dysfonctionnements étaient dus à une cyberattaque ARTEX pilotée par l'intelligence artificielle. Cette attaque a contraint l'organisation à déconnecter ses systèmes informatiques.",
+        "impact": "Cet événement oblige l'administrateur réseau à intégrer la menace des attaques automatisées par IA dans la protection des infrastructures critiques."
+      },
+      {
+        "titre": "Coinbase confirme une faille le jour de Noël après 80 millions de dollars de retraits de cryptomonnaies",
+        "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+        "published": "2026-12-26",
+        "resume": "La plateforme d'échange de cryptomonnaies Coinbase a confirmé que des acteurs malveillants ont exploité une vulnérabilité le jour de Noël pour dérober des fonds d'entreprise. Cela fait suite à des signalements faisant état de plus de 86 millions de dollars de retraits suspects en cryptomonnaies.",
+        "impact": "Cette situation rappelle aux gestionnaires de réseaux l'importance critique de la correction rapide des vulnérabilités applicatives et de la surveillance des accès."
+      },
+      {
+        "titre": "Sortie de Kali Linux 2026.4 avec 5 nouveaux outils et GNOME 51",
+        "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+        "published": "2026-12-26",
+        "resume": "Kali Linux a publié la version 2026.4, qui est sa dernière mise à jour de l'année. Elle introduit cinq nouveaux outils de piratage, l'environnement de bureau GNOME 51, de nombreuses mises à jour de sécurité et un support amélioré de Kali NetHunter pour les montres connectées.",
+        "impact": "Cette évolution de l'arsenal offensif pousse les professionnels des réseaux à se familiariser avec ces nouveaux outils pour mieux tester et renforcer la sécurité de leurs architectures."
+      }
+    ]
+  },
+  {
     "date": "2026-12-26",
     "type": "daily",
     "file": "2026-12-26.md",
