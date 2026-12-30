@@ -1,5 +1,48 @@
 [
   {
+    "date": "2026-12-30",
+    "type": "daily",
+    "file": "2026-12-30.md",
+    "articles": [
+      {
+        "titre": "Une nouvelle faille du noyau Linux \"BunkerBuster\" permet aux attaquants de contourner les pare-feu",
+        "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+        "published": "2026-12-30",
+        "resume": "Une faille de sécurité vieille de 12 ans dans le noyau Linux permet à des attaquants distants de contourner les règles de pare-feu IPv6. Cette vulnérabilité offre un accès direct à des services réseau internes ou restreints habituellement bloqués.",
+        "impact": "L'administrateur réseau doit auditer et renforcer ses configurations de pare-feu au niveau des hôtes pour contrer les contournements inattendus du trafic IPv6."
+      },
+      {
+        "titre": "PaperCut corrige sept failles exploitées lors d'attaques zero-day",
+        "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+        "published": "2026-12-29",
+        "resume": "PaperCut a publié des mises à jour de sécurité d'urgence pour ses logiciels de gestion d'impression NG et MF. Ces correctifs colmatent sept vulnérabilités, dont certaines ont été activement exploitées contre des serveurs exposés sur Internet.",
+        "impact": "Le responsable des infrastructures est incité à appliquer rapidement les correctifs sur les serveurs critiques pour limiter l'exposition aux attaques de type zero-day."
+      },
+      {
+        "titre": "Des pirates exploitent une faille RCE critique dans l'agent IA de ByteDance",
+        "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+        "published": "2026-12-29",
+        "resume": "Une vulnérabilité critique référencée CVE-2026-81735 dans l'agent IA open-source UI-TARS de ByteDance fait l'objet d'exploitations en cours. Des attaquants l'utilisent pour exécuter des commandes à distance sans aucune authentification requise.",
+        "impact": "Ce type d'incident oblige l'administrateur à intégrer la sécurité des nouveaux outils d'intelligence artificielle dans son périmètre de surveillance des menaces."
+      },
+      {
+        "titre": "Le Wyoming déclare l'état d'urgence après une vague de cyberattaques",
+        "title": "Wyoming declares state of emergency after flood of cyberattacks",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+        "published": "2026-12-29",
+        "resume": "L'État du Wyoming a proclamé l'état d'urgence à la suite d'une série de cyberattaques survenues au cours du mois. La dernière en date a directement touché plusieurs systèmes informatiques gouvernementaux.",
+        "impact": "Cela rappelle aux équipes réseaux l'importance de maintenir des plans de réponse aux incidents robustes face à la recrudescence des attaques de grande envergure."
+      }
+    ]
+  },
+  {
     "date": "2026-12-29",
     "type": "daily",
     "file": "2026-12-29.md",
