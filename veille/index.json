@@ -1,5 +1,48 @@
 [
   {
+    "date": "2026-12-31",
+    "type": "daily",
+    "file": "2026-12-31.md",
+    "articles": [
+      {
+        "titre": "Une nouvelle faille dans Vim permet l'exécution de commandes sous Linux et macOS lors de l'ouverture de fichiers",
+        "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+        "published": "2026-12-31",
+        "resume": "Une vulnérabilité découverte dans l'éditeur de texte Vim permet à des attaquants d'exécuter des commandes arbitraires. Cela se produit lorsque les utilisateurs ouvrent des fichiers texte spécialement conçus sur des systèmes Unix.",
+        "impact": "Cela oblige l'administrateur à surveiller et à patcher rapidement les outils de développement et d'édition de texte présents sur les serveurs et les postes de travail."
+      },
+      {
+        "titre": "La NSA confirme des faiblesses dans la cryptographie ECC, DSA et Diffie-Hellman",
+        "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+        "published": "2026-12-30",
+        "resume": "Le gouvernement américain prévient que des avancées mathématiques réalisées par des laboratoires d'IA menacent des algorithmes de chiffrement largement utilisés. Sont notamment concernés ceux qui sécurisent le trafic web, les logiciels et les connexions distantes.",
+        "impact": "Cette évolution pousse l'administrateur à revoir les politiques de chiffrement et à préparer la transition vers des protocoles résistants aux nouvelles menaces cryptographiques."
+      },
+      {
+        "titre": "Des pirates de faux support informatique ont transféré 44 Go de données vers le cloud en 80 minutes",
+        "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+        "published": "2026-12-30",
+        "resume": "Des attaquants utilisant des variantes du malware SynkLoader lors de fausses campagnes de support technique ont exfiltré plus de 43 Go de données d'une organisation en seulement 80 minutes. Cet incident démontre la rapidité d'action des acteurs malveillants.",
+        "impact": "L'administrateur réseau doit intégrer la détection comportementale rapide des transferts massifs de données dans ses outils de supervision et de réponse aux incidents."
+      },
+      {
+        "titre": "Une faille vieille de 26 ans dans la glibc Linux donne les privilèges root sur la plupart des distributions",
+        "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+        "published": "2026-12-30",
+        "resume": "Une vulnérabilité d'élévation de privilèges locale présente depuis 26 ans dans la bibliothèque GNU C (glibc) permet à des attaquants locaux non privilégiés d'obtenir un accès root. Cette faille touche les installations par défaut des principales distributions Linux.",
+        "impact": "Pour le gestionnaire d'infrastructure, cela se traduit par la nécessité absolue d'auditer le parc de serveurs Linux et d'appliquer les correctifs système de toute urgence."
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "type": "daily",
     "file": "2026-12-30.md",
