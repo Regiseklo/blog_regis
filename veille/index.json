@@ -1,5 +1,48 @@
 [
   {
+    "date": "2027-01-01",
+    "type": "daily",
+    "file": "2027-01-01.md",
+    "articles": [
+      {
+        "titre": "La Virginie déclare l'état d'urgence suite à l'escalade des cyberattaques par IA",
+        "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+        "published": "2026-12-31",
+        "resume": "La gouverneure de l'État de Virginie a déclaré l'état d'urgence en réponse aux cybermenaces croissantes ciblant les agences étatiques. Ces attaques en cours sont alimentées par l'intelligence artificielle.",
+        "impact": "Cette situation pousse l'administrateur réseau à intégrer de nouveaux outils de défense automatisés pour contrer des menaces de plus en plus sophistiquées et rapides."
+      },
+      {
+        "titre": "Anthropic confirme des cyberattaques échouées au milieu d'une violation de l'IA de Google",
+        "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+        "published": "2026-12-31",
+        "resume": "Anthropic a confirmé avoir été la cible de cyberattaques infructueuses. Cet événement s'est produit au même moment où des pirates informatiques ont infiltré Google pour voler du code de deux de ses modèles d'IA Gemini.",
+        "impact": "Pour le technicien SISR, cela souligne la nécessité absolue de renforcer la sécurisation et le cloisonnement des accès aux environnements de développement et de données sensibles."
+      },
+      {
+        "titre": "Zoho confirme une violation de données après le compromis de comptes d'employés par des pirates",
+        "title": "Zoho confirms data breach after hackers compromise employee accounts",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+        "published": "2026-12-31",
+        "resume": "Zoho a révélé une fuite de données suite à un piratage. Des attaquants ont compromis les comptes professionnels de deux salariés en utilisant une attaque par ingénierie sociale.",
+        "impact": "L'administrateur doit redoubler de vigilance sur la sensibilisation des utilisateurs et l'application stricte du principe du moindre privilège sur les comptes à hauts risques."
+      },
+      {
+        "titre": "La fondation Apache divulgue une violation de sécurité et réinitialise ses identifiants",
+        "title": "Apache Software Foundation discloses breach, resets credentials",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+        "published": "2026-12-30",
+        "resume": "La Fondation Apache Software a rendu public un incident de sécurité survenu début décembre. Des attaquants sont parvenus à s'introduire dans leurs systèmes internes et leurs serveurs de sauvegarde.",
+        "impact": "L'évolution du métier impose désormais de surveiller étroitement la santé des infrastructures internes et d'automatiser le renouvellement massif des accès après chaque intrusion."
+      }
+    ]
+  },
+  {
     "date": "2026-12-31",
     "type": "daily",
     "file": "2026-12-31.md",
